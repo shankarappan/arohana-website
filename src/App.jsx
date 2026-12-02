@@ -352,9 +352,9 @@ export function App() {
             </div>
             <div className="story-copy">
               <p>
-                Arohana is where the ancient soul of Carnatic music meets the limitless
-                spirit of jazz. We blend intricate melodic language, expressive
-                improvisation and dynamic rhythmic interplay into one living conversation.
+                Arohana is a live ensemble from Aotearoa New Zealand that blends South Indian
+                Carnatic music with jazz. Carnatic ragas and rhythmic patterns meet jazz
+                improvisation in originals such as Rasika and Madras Mail.
               </p>
               <p>
                 Emerging from Aotearoa New Zealand’s vibrant cultural tapestry, our music
@@ -402,9 +402,9 @@ export function App() {
               introducing audiences to the rich textures and spontaneous energy of
               Jazz–Carnatic fusion.
             </p>
-            <button className="text-action" onClick={() => scrollToId("artists")}>
-              Meet the ensemble <ArrowRight weight="light" />
-            </button>
+            <a className="text-action" href="https://commonfolk.co.nz/event/arohana-lopdell-house/">
+              See the Lopdell House concert listing <ArrowRight weight="light" />
+            </a>
           </div>
         </section>
 
@@ -482,7 +482,8 @@ export function App() {
               to your stage.
             </h2>
             <p>
-              Let’s create an unforgettable musical journey for your audience.
+              Arohana performs original Carnatic jazz for festivals, venues and concert presenters.
+              When you enquire, share your proposed date, venue, audience and any stage or sound requirements.
             </p>
             <a
               className="booking-email"

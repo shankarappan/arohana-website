@@ -9,3 +9,4 @@ dist/
 design-qa/
 design-reference/source-assets/
 .DS_Store
+dist-prerender/
