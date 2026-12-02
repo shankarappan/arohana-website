@@ -149,6 +149,7 @@ export function App() {
   const handleSubmit = (event) => {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
+    document.dispatchEvent(new Event("site:enquiry"));
     window.location.href = buildBookingMailto({
       name: form.get("name")?.toString(),
       email: form.get("email")?.toString(),
